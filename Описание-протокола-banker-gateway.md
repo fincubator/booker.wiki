@@ -179,7 +179,6 @@ response = {
 `new_order` и `update_order`
 Банкер уведомляет шлюз о новом ордере или об обновлении старого
 
-Banker-->  to-->  gateway --> request -->
 ```python
 request = {
 'jsonrpc': "2.0",
