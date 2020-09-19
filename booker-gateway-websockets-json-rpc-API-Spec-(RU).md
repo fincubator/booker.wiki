@@ -1,5 +1,5 @@
 # Методы Booker/gateway websockets-json-rpc API
-### Методы BookerServer->>GatewayClient API
+###  BookerServer->>GatewayClient API
 
 * create_order
 
