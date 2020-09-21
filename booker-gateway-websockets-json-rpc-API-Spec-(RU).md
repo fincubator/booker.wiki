@@ -114,7 +114,7 @@ Booker запрашивает адрес, на который пользоват
 **Request -->**
 ```json
 {"jsonrpc": "2.0", 
-"method": "validate_address", 
+"method": "get_deposit_address", 
 "params": {"user": "some_username", 
            "deposit_address": "gateway_deposit_address"},
 "id": "fcd2730a-b539-4b19-93ee-7502f2956b0c"}
