@@ -208,11 +208,12 @@ Booker, обработав ордер с успешной in-транзакци�
         "coin": "FINTEH.USDT",
         "to_address": "user_target_deposit_address",
        },
-    "order_type: "DEPOSIT" - всегда.
+    "order_type": "DEPOSIT"
   },
 "id": "fcd2730a-b539-4b19-93ee-7502f2956b0c"}
 
 Ответ всегда пустой.
+
 **<-- Response**
 ```json
 {"jsonrpc": "2.0", 
