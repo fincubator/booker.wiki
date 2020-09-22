@@ -64,9 +64,9 @@
 "method": "update_order", 
 "params":     
 {
-  "order_id": "33b91e2e-5c86-48ce-8530-470b95111659"
-    "in_tx":
-      {"confirmations": 3}
+  "order_id": "33b91e2e-5c86-48ce-8530-470b95111659",
+  "in_tx":
+      {"confirmations": 3},
 },
 "id": "fcd2730a-b539-4b19-93ee-7502f2956b0c"}
 ```
