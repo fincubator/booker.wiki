@@ -190,6 +190,38 @@ Booker, обработав ордер с успешной in-транзакци�
 "id": "fcd2730a-b539-4b19-93ee-7502f2956b0c"}
 ```
 
+* create_empty_order
+
+Используется для шлюзов, которым необходимо создавать пустые ордера (без транзакций). Структура params запроса идентичны init_new_tx, с той разницей, что в create_empty_order нет многих полей транзакций
+**Request -->**
+```json
+{"jsonrpc": "2.0", 
+"method": "create_empty_order", 
+"params": 
+   {"order_id": "33b91e2e-5c86-48ce-8530-470b95111659", 
+    "order_type": "DEPOSIT",
+    "in_tx": {
+        "coin": "USDT",
+        "to_address": "gateway_native_deposit_address",
+       },
+    "out_tx": {
+        "coin": "FINTEH.USDT",
+        "to_address": "user_target_deposit_address",
+       },
+    "order_type: "DEPOSIT" - всегда.
+  },
+"id": "fcd2730a-b539-4b19-93ee-7502f2956b0c"}
+
+Ответ всегда пустой.
+**<-- Response**
+```json
+{"jsonrpc": "2.0", 
+"error": null, 
+"result":     
+{
+},
+"id": "fcd2730a-b539-4b19-93ee-7502f2956b0c"}
+```
 
 
 # Терминология
