@@ -192,7 +192,7 @@ Booker, обработав ордер с успешной in-транзакци�
 
 * create_empty_order
 
-Используется для шлюзов, которым необходимо создавать пустые ордера (без транзакций). Структура params запроса идентичны init_new_tx, с той разницей, что в create_empty_order нет многих полей транзакций
+Используется для шлюзов, которым необходимо создавать пустые ордера (без транзакций). Структура params запроса идентичны init_new_tx, с той разницей, что в create_empty_order большинство полей дефолтные(пустые). Не пустые поля только coin и to_address
 **Request -->**
 ```json
 {"jsonrpc": "2.0", 
@@ -203,14 +203,28 @@ Booker, обработав ордер с успешной in-транзакци�
     "in_tx": {
         "coin": "USDT",
         "to_address": "gateway_native_deposit_address",
+        "from_address": null,
+        "amount": 0,
+        "created_at": "2020-09-19 03:10:05.059564",
+        "error": "NO_ERROR",
+        "tx_id": null,
+        "confirmations": 0,
+        "max_confirmations": 0
        },
     "out_tx": {
         "coin": "FINTEH.USDT",
         "to_address": "user_target_deposit_address",
-       },
-    "order_type": "DEPOSIT"
+        "from_address": null,
+        "amount": 0,
+        "created_at": "2020-09-19 03:10:05.059564",
+        "error": "NO_ERROR",
+        "tx_id": null,
+        "confirmations": 0,
+        "max_confirmations": 0
+    }
   },
 "id": "fcd2730a-b539-4b19-93ee-7502f2956b0c"}
+```
 
 Ответ всегда пустой.
 
