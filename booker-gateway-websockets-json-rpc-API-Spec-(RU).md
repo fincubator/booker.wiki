@@ -14,16 +14,20 @@
 "method": "create_order", 
 "params":     
 {
+ "in_tx": {
     "coin": "FINTEH.USDT",
     "to_address": "gateway_target_address",
     "from_address": "user_target_account", 
-    "amount": "55.5",
+    "amount": "66.6",
     "created_at": "2020-09-19 03:10:05.059564",
     "error": "NO_ERROR",
     "tx_id": "Some:BitsharesOperationIdentifier",
     "confirmations": 1,
     "max_confirmations": 5
-},
+    },
+ "out_tx": {
+    "to_address": "gateway_target_address"
+    },
 "id": "fcd2730a-b539-4b19-93ee-7502f2956b0c"}
 ```
 
@@ -46,8 +50,11 @@
             "confirmations": 1,
             "max_confirmations": 5
            },
-    "out_tx": null
-  },
+    "out_tx": {
+        "to_address": "gateway_target_address"
+        "coin": "USDT",
+        "amount": "66.6"
+      },
 "id": "fcd2730a-b539-4b19-93ee-7502f2956b0c"}
 ```
 
